@@ -1,0 +1,1234 @@
+{
+  "meta": {
+    "phase": "Phase 01 - Business Understanding & Data Understanding",
+    "generated_at_utc": "2026-12-20T10:38:59+00:00",
+    "project_root": "E:\\0.Projects\\ecommerce-web-analytics",
+    "raw_directory": "E:\\0.Projects\\ecommerce-web-analytics\\data\\raw",
+    "currency_assumption": "All *_usd columns are USD; no currency conversion is applied.",
+    "timestamp_assumption": "created_at values are naive timestamps; no timezone metadata exists in source files."
+  },
+  "raw_files": {
+    "website_sessions": {
+      "file_name": "website_sessions.csv",
+      "bytes": 42106732,
+      "sha256": "dc975b8c51b4ebdc56b94863c9e1cd94e74d1a9f36ce296d45707a8df87b8204",
+      "encoding": "UTF-8 (decoded successfully)",
+      "bom_utf8": false,
+      "newline_style": "CRLF",
+      "crlf_count": 472872,
+      "lf_count": 472872,
+      "rows": 472871,
+      "columns": 9,
+      "raw_pandas_dtypes": {
+        "website_session_id": "int64",
+        "created_at": "object",
+        "user_id": "int64",
+        "is_repeat_session": "int64",
+        "utm_source": "object",
+        "utm_campaign": "object",
+        "utm_content": "object",
+        "device_type": "object",
+        "http_referer": "object"
+      },
+      "date_parse": {
+        "parsed": 472871,
+        "unparsed": 0,
+        "min": "2012-03-19 08:04:16",
+        "max": "2015-03-19 07:59:08"
+      }
+    },
+    "website_pageviews": {
+      "file_name": "website_pageviews.csv",
+      "bytes": 56915398,
+      "sha256": "e325f5678acc76356670a7538d185613265ba26038c6a2a5a0af68cc68722c4a",
+      "encoding": "UTF-8 (decoded successfully)",
+      "bom_utf8": false,
+      "newline_style": "LF",
+      "crlf_count": 0,
+      "lf_count": 1188125,
+      "rows": 1188124,
+      "columns": 4,
+      "raw_pandas_dtypes": {
+        "website_pageview_id": "int64",
+        "created_at": "object",
+        "website_session_id": "int64",
+        "pageview_url": "object"
+      },
+      "date_parse": {
+        "parsed": 1188124,
+        "unparsed": 0,
+        "min": "2012-03-19 08:04:16",
+        "max": "2015-03-19 07:59:32"
+      }
+    },
+    "orders": {
+      "file_name": "orders.csv",
+      "bytes": 1819538,
+      "sha256": "ed9923cfbdbb9e9d8e1eaf6443d45085165bd067709c359e7189769c835deefe",
+      "encoding": "UTF-8 (decoded successfully)",
+      "bom_utf8": false,
+      "newline_style": "CRLF",
+      "crlf_count": 32314,
+      "lf_count": 32314,
+      "rows": 32313,
+      "columns": 8,
+      "raw_pandas_dtypes": {
+        "order_id": "int64",
+        "created_at": "object",
+        "website_session_id": "int64",
+        "user_id": "int64",
+        "primary_product_id": "int64",
+        "items_purchased": "int64",
+        "price_usd": "float64",
+        "cogs_usd": "float64"
+      },
+      "date_parse": {
+        "parsed": 32313,
+        "unparsed": 0,
+        "min": "2012-03-19 10:42:46",
+        "max": "2015-03-19 05:38:31"
+      }
+    },
+    "order_items": {
+      "file_name": "order_items.csv",
+      "bytes": 1933914,
+      "sha256": "751514dfc2f6862dd1afe67dff7f313ec8299eae3fffbb18b1de50bfce93e903",
+      "encoding": "UTF-8 (decoded successfully)",
+      "bom_utf8": false,
+      "newline_style": "CRLF",
+      "crlf_count": 40026,
+      "lf_count": 40026,
+      "rows": 40025,
+      "columns": 7,
+      "raw_pandas_dtypes": {
+        "order_item_id": "int64",
+        "created_at": "object",
+        "order_id": "int64",
+        "product_id": "int64",
+        "is_primary_item": "int64",
+        "price_usd": "float64",
+        "cogs_usd": "float64"
+      },
+      "date_parse": {
+        "parsed": 40025,
+        "unparsed": 0,
+        "min": "2012-03-19 10:42:46",
+        "max": "2015-03-19 05:38:31"
+      }
+    },
+    "products": {
+      "file_name": "products.csv",
+      "bytes": 225,
+      "sha256": "116d5f261a5934c46232a3083b9da298cca94157826a41e87566c8c4034175a8",
+      "encoding": "UTF-8 (decoded successfully)",
+      "bom_utf8": false,
+      "newline_style": "CRLF",
+      "crlf_count": 5,
+      "lf_count": 5,
+      "rows": 4,
+      "columns": 3,
+      "raw_pandas_dtypes": {
+        "product_id": "int64",
+        "created_at": "object",
+        "product_name": "object"
+      },
+      "date_parse": {
+        "parsed": 4,
+        "unparsed": 0,
+        "min": "2012-03-19 08:00:00",
+        "max": "2014-02-05 10:00:00"
+      }
+    },
+    "order_item_refunds": {
+      "file_name": "order_item_refunds.csv",
+      "bytes": 73965,
+      "sha256": "50ad2b8dd1c3dffed3fb9bf0bf288d026bd19cd1032d28ddc59c2623e07a1186",
+      "encoding": "UTF-8 (decoded successfully)",
+      "bom_utf8": false,
+      "newline_style": "CRLF",
+      "crlf_count": 1732,
+      "lf_count": 1732,
+      "rows": 1731,
+      "columns": 5,
+      "raw_pandas_dtypes": {
+        "order_item_refund_id": "int64",
+        "created_at": "object",
+        "order_item_id": "int64",
+        "order_id": "int64",
+        "refund_amount_usd": "float64"
+      },
+      "date_parse": {
+        "parsed": 1731,
+        "unparsed": 0,
+        "min": "2012-04-06 11:32:43",
+        "max": "2015-04-01 18:11:08"
+      }
+    }
+  },
+  "table_profiles": {
+    "website_sessions": {
+      "rows": 472871,
+      "columns": 9,
+      "candidate_primary_key": "website_session_id",
+      "pk_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "pk_min": 1,
+      "pk_max": 472871,
+      "pk_contiguous": true,
+      "pk_file_order_monotonic_increasing": true,
+      "date_min": "2012-03-19 08:04:16",
+      "date_max": "2015-03-19 07:59:08",
+      "column_profile": {
+        "website_session_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 472871,
+          "min": 1.0,
+          "max": 472871.0,
+          "sum": 111803727756.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "created_at": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "timestamp",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 470444,
+          "min": "2012-03-19 08:04:16",
+          "max": "2015-03-19 07:59:08"
+        },
+        "user_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "logical_customer_identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 394318,
+          "min": 1.0,
+          "max": 394318.0,
+          "sum": 93646412989.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "is_repeat_session": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "boolean_flag",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "sum": 78553.0,
+          "zero_count": 394318,
+          "negative_count": 0,
+          "nonpositive_count": 394318
+        },
+        "utm_source": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "category_text",
+          "null_count": 83328,
+          "null_pct": 0.176217,
+          "distinct_non_null": 3,
+          "empty_string_count": 0,
+          "leading_trailing_whitespace_count": 0,
+          "distinct_values": [
+            "bsearch",
+            "gsearch",
+            "socialbook"
+          ]
+        },
+        "utm_campaign": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "category_text",
+          "null_count": 83328,
+          "null_pct": 0.176217,
+          "distinct_non_null": 4,
+          "empty_string_count": 0,
+          "leading_trailing_whitespace_count": 0,
+          "distinct_values": [
+            "brand",
+            "desktop_targeted",
+            "nonbrand",
+            "pilot"
+          ]
+        },
+        "utm_content": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "category_text",
+          "null_count": 83328,
+          "null_pct": 0.176217,
+          "distinct_non_null": 6,
+          "empty_string_count": 0,
+          "leading_trailing_whitespace_count": 0,
+          "distinct_values": [
+            "b_ad_1",
+            "b_ad_2",
+            "g_ad_1",
+            "g_ad_2",
+            "social_ad_1",
+            "social_ad_2"
+          ]
+        },
+        "device_type": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "category_text",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 2,
+          "empty_string_count": 0,
+          "leading_trailing_whitespace_count": 0,
+          "distinct_values": [
+            "desktop",
+            "mobile"
+          ]
+        },
+        "http_referer": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "url_text",
+          "null_count": 39917,
+          "null_pct": 0.084414,
+          "distinct_non_null": 3,
+          "empty_string_count": 0,
+          "leading_trailing_whitespace_count": 0,
+          "distinct_values": [
+            "https://www.bsearch.com",
+            "https://www.gsearch.com",
+            "https://www.socialbook.com"
+          ]
+        }
+      }
+    },
+    "website_pageviews": {
+      "rows": 1188124,
+      "columns": 4,
+      "candidate_primary_key": "website_pageview_id",
+      "pk_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "pk_min": 1,
+      "pk_max": 1188124,
+      "pk_contiguous": true,
+      "pk_file_order_monotonic_increasing": true,
+      "date_min": "2012-03-19 08:04:16",
+      "date_max": "2015-03-19 07:59:32",
+      "column_profile": {
+        "website_pageview_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 1188124,
+          "min": 1.0,
+          "max": 1188124.0,
+          "sum": 705819913750.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "created_at": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "timestamp",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 1171962,
+          "min": "2012-03-19 08:04:16",
+          "max": "2015-03-19 07:59:32"
+        },
+        "website_session_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 472871,
+          "min": 1.0,
+          "max": 472871.0,
+          "sum": 290447028776.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "pageview_url": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "url_path_text",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 16,
+          "empty_string_count": 0,
+          "leading_trailing_whitespace_count": 0,
+          "distinct_values": [
+            "/billing",
+            "/billing-2",
+            "/cart",
+            "/home",
+            "/lander-1",
+            "/lander-2",
+            "/lander-3",
+            "/lander-4",
+            "/lander-5",
+            "/products",
+            "/shipping",
+            "/thank-you-for-your-order",
+            "/the-birthday-sugar-panda",
+            "/the-forever-love-bear",
+            "/the-hudson-river-mini-bear",
+            "/the-original-mr-fuzzy"
+          ]
+        }
+      }
+    },
+    "orders": {
+      "rows": 32313,
+      "columns": 8,
+      "candidate_primary_key": "order_id",
+      "pk_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "pk_min": 1,
+      "pk_max": 32313,
+      "pk_contiguous": true,
+      "pk_file_order_monotonic_increasing": true,
+      "date_min": "2012-03-19 10:42:46",
+      "date_max": "2015-03-19 05:38:31",
+      "column_profile": {
+        "order_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 32313,
+          "min": 1.0,
+          "max": 32313.0,
+          "sum": 522081141.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "created_at": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "timestamp",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 32299,
+          "min": "2012-03-19 10:42:46",
+          "max": "2015-03-19 05:38:31"
+        },
+        "website_session_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 32313,
+          "min": 20.0,
+          "max": 472818.0,
+          "sum": 8346198725.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "user_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "logical_customer_identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 31696,
+          "min": 13.0,
+          "max": 394273.0,
+          "sum": 6969643402.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "primary_product_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 4,
+          "min": 1.0,
+          "max": 4.0,
+          "sum": 44995.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "items_purchased": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "integer_measure",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 2,
+          "min": 1.0,
+          "max": 2.0,
+          "sum": 40025.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "price_usd": {
+          "raw_pandas_dtype": "float64",
+          "logical_type": "decimal_money",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 10,
+          "min": 29.99,
+          "max": 109.98,
+          "sum": 1938509.75,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "cogs_usd": {
+          "raw_pandas_dtype": "float64",
+          "logical_type": "decimal_money",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 10,
+          "min": 9.49,
+          "max": 41.98,
+          "sum": 722370.25,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        }
+      }
+    },
+    "order_items": {
+      "rows": 40025,
+      "columns": 7,
+      "candidate_primary_key": "order_item_id",
+      "pk_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "pk_min": 1,
+      "pk_max": 40025,
+      "pk_contiguous": true,
+      "pk_file_order_monotonic_increasing": true,
+      "date_min": "2012-03-19 10:42:46",
+      "date_max": "2015-03-19 05:38:31",
+      "column_profile": {
+        "order_item_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 40025,
+          "min": 1.0,
+          "max": 40025.0,
+          "sum": 801020325.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "created_at": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "timestamp",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 32299,
+          "min": "2012-03-19 10:42:46",
+          "max": "2015-03-19 05:38:31"
+        },
+        "order_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 32313,
+          "min": 1.0,
+          "max": 32313.0,
+          "sum": 685306349.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "product_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 4,
+          "min": 1.0,
+          "max": 4.0,
+          "sum": 70845.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "is_primary_item": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "boolean_flag",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "sum": 32313.0,
+          "zero_count": 7712,
+          "negative_count": 0,
+          "nonpositive_count": 7712
+        },
+        "price_usd": {
+          "raw_pandas_dtype": "float64",
+          "logical_type": "decimal_money",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 4,
+          "min": 29.99,
+          "max": 59.99,
+          "sum": 1938509.75,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "cogs_usd": {
+          "raw_pandas_dtype": "float64",
+          "logical_type": "decimal_money",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 4,
+          "min": 9.49,
+          "max": 22.49,
+          "sum": 722370.25,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        }
+      }
+    },
+    "products": {
+      "rows": 4,
+      "columns": 3,
+      "candidate_primary_key": "product_id",
+      "pk_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "pk_min": 1,
+      "pk_max": 4,
+      "pk_contiguous": true,
+      "pk_file_order_monotonic_increasing": true,
+      "date_min": "2012-03-19 08:00:00",
+      "date_max": "2014-02-05 10:00:00",
+      "column_profile": {
+        "product_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 4,
+          "min": 1.0,
+          "max": 4.0,
+          "sum": 10.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "created_at": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "timestamp",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 4,
+          "min": "2012-03-19 08:00:00",
+          "max": "2014-02-05 10:00:00"
+        },
+        "product_name": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "text",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 4,
+          "empty_string_count": 0,
+          "leading_trailing_whitespace_count": 0,
+          "distinct_values": [
+            "The Birthday Sugar Panda",
+            "The Forever Love Bear",
+            "The Hudson River Mini bear",
+            "The Original Mr. Fuzzy"
+          ]
+        }
+      }
+    },
+    "order_item_refunds": {
+      "rows": 1731,
+      "columns": 5,
+      "candidate_primary_key": "order_item_refund_id",
+      "pk_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "pk_min": 1,
+      "pk_max": 1731,
+      "pk_contiguous": true,
+      "pk_file_order_monotonic_increasing": true,
+      "date_min": "2012-04-06 11:32:43",
+      "date_max": "2015-04-01 18:11:08",
+      "column_profile": {
+        "order_item_refund_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 1731,
+          "min": 1.0,
+          "max": 1731.0,
+          "sum": 1499046.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "created_at": {
+          "raw_pandas_dtype": "object",
+          "logical_type": "timestamp",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 1731,
+          "min": "2012-04-06 11:32:43",
+          "max": "2015-04-01 18:11:08"
+        },
+        "order_item_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 1731,
+          "min": 57.0,
+          "max": 39950.0,
+          "sum": 31975404.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "order_id": {
+          "raw_pandas_dtype": "int64",
+          "logical_type": "identifier",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 1723,
+          "min": 57.0,
+          "max": 32255.0,
+          "sum": 27467927.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        },
+        "refund_amount_usd": {
+          "raw_pandas_dtype": "float64",
+          "logical_type": "decimal_money",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "distinct_non_null": 4,
+          "min": 29.99,
+          "max": 59.99,
+          "sum": 85338.69,
+          "zero_count": 0,
+          "negative_count": 0,
+          "nonpositive_count": 0
+        }
+      }
+    }
+  },
+  "relationships": {
+    "primary_key_duplicates": {
+      "website_sessions": 0,
+      "website_pageviews": 0,
+      "orders": 0,
+      "order_items": 0,
+      "products": 0,
+      "order_item_refunds": 0
+    },
+    "foreign_key_orphans": {
+      "pageviews.website_session_id -> sessions.website_session_id": 0,
+      "orders.website_session_id -> sessions.website_session_id": 0,
+      "orders.user_id -> sessions.user_id": 0,
+      "orders.primary_product_id -> products.product_id": 0,
+      "order_items.order_id -> orders.order_id": 0,
+      "order_items.product_id -> products.product_id": 0,
+      "order_item_refunds.order_item_id -> order_items.order_item_id": 0,
+      "order_item_refunds.order_id -> orders.order_id": 0
+    },
+    "sessions_to_pageviews": {
+      "cardinality_observed": "1 session -> 1..7 pageviews",
+      "sessions_without_pageviews": 0,
+      "pageviews_without_session": 0,
+      "pageviews_per_session": {
+        "min": 1,
+        "max": 7,
+        "mean": 2.512575,
+        "distribution": {
+          "1": 211640,
+          "2": 51017,
+          "3": 115261,
+          "4": 30469,
+          "5": 12426,
+          "6": 19745,
+          "7": 32313
+        }
+      }
+    },
+    "sessions_to_orders": {
+      "cardinality_observed": "1 session -> 0..1 order",
+      "max_orders_per_session": 1,
+      "sessions_with_multiple_orders": 0,
+      "sessions_with_order": 32313,
+      "orders_without_session": 0,
+      "conversion_ratio": 0.068334
+    },
+    "orders_to_order_items": {
+      "cardinality_observed": "1 order -> 1..2 order items",
+      "orders_without_items": 0,
+      "items_without_order": 0,
+      "items_per_order": {
+        "min": 1,
+        "max": 2,
+        "mean": 1.238666,
+        "distribution": {
+          "1": 24601,
+          "2": 7712
+        }
+      }
+    },
+    "order_items_to_refunds": {
+      "cardinality_observed": "1 order item -> 0..1 refund in this snapshot",
+      "refund_events": 1731,
+      "distinct_refunded_order_items": 1731,
+      "distinct_refunded_orders": 1723,
+      "max_refunds_per_item": 1,
+      "items_with_multiple_refunds": 0,
+      "refunds_without_item": 0,
+      "refunds_per_order_distribution": {
+        "1": 1715,
+        "2": 8
+      },
+      "refund_order_id_mismatches": 0
+    },
+    "products_to_order_items_and_primary_orders": {
+      "cardinality_observed": "1 product -> 0..N order items; 1 product -> 0..N primary orders",
+      "products_with_order_items": 4,
+      "products_with_primary_orders": 4,
+      "order_items_without_product": 0,
+      "orders_without_primary_product": 0
+    },
+    "logical_customer_user_id": {
+      "note": "user_id is a logical customer key shared by sessions and orders; no users source table exists.",
+      "distinct_users": 394318,
+      "sessions_per_user": {
+        "min": 1,
+        "max": 4,
+        "distribution": {
+          "1": 343048,
+          "2": 37386,
+          "3": 485,
+          "4": 13399
+        }
+      },
+      "users_with_multiple_sessions": 51270,
+      "ordering_users": 31696,
+      "non_ordering_users": 362622,
+      "orders_per_ordering_user": {
+        "1": 31105,
+        "2": 565,
+        "3": 26
+      },
+      "repeat_buyers_2plus_orders": 591,
+      "first_session_repeat_flag_1": 0,
+      "repeat_flag_violations_vs_user_sequence": 0,
+      "tied_session_timestamps_within_user": 0,
+      "users_with_first_order_before_first_session": 0,
+      "order_user_session_user_mismatches": 0
+    }
+  },
+  "logical_consistency": {
+    "session_created_at_equals_first_pageview": 472871,
+    "session_created_at_before_first_pageview": 0,
+    "session_created_at_after_first_pageview": 0,
+    "order_created_at_equals_last_pageview": 32313,
+    "order_last_pageview_is_thank_you": 32313,
+    "order_created_at_equals_thank_you_pageview": 32313,
+    "thank_you_pageviews": 32313,
+    "thank_you_pageview_sessions_without_order": 0,
+    "orders_without_thank_you_pageview": 0,
+    "orders_items_purchased_equals_item_row_count": 32313,
+    "orders_price_equals_sum_item_price": 32313,
+    "orders_cogs_equals_sum_item_cogs": 32313,
+    "orders_with_exactly_one_primary_item": 32313,
+    "orders_primary_product_matches_primary_item": 32313,
+    "orders_with_duplicate_product_lines": 0,
+    "order_items_created_at_equals_order_created_at": 40025,
+    "refunds_amount_equals_item_price": 1731,
+    "refunds_amount_below_item_price": 0,
+    "refunds_amount_above_item_price": 0,
+    "refunds_before_order": 0,
+    "refund_lag_days": {
+      "min": 2.0,
+      "median": 9.25,
+      "max": 16.0
+    },
+    "pageview_timestamp_ties_global": 16162,
+    "pageview_timestamp_ties_within_session": 0,
+    "duplicate_pageview_url_within_session": 0,
+    "session_timestamp_ties_global": 2427,
+    "order_timestamp_ties_global": 14
+  },
+  "utm_and_referer": {
+    "any_utm_null": 83328,
+    "all_utm_null": 83328,
+    "partial_utm_null": 0,
+    "utm_missing_without_referer": 39917,
+    "utm_missing_with_referer": 43411,
+    "referer_missing_total": 39917,
+    "utm_missing_total": 83328,
+    "utm_missing_share_of_all_sessions": 0.176217,
+    "by_repeat_session": {
+      "0": {
+        "sessions": 394318,
+        "utm_missing": 30999,
+        "utm_missing_rate": 0.078614,
+        "referer_missing": 14700
+      },
+      "1": {
+        "sessions": 78553,
+        "utm_missing": 52329,
+        "utm_missing_rate": 0.666162,
+        "referer_missing": 25217
+      }
+    },
+    "missing_utm_by_present_referer": {
+      "https://www.bsearch.com": 8209,
+      "https://www.gsearch.com": 35202
+    },
+    "missing_utm_with_referer_missing": 39917,
+    "utm_source_counts_including_missing": {
+      "bsearch": 62823,
+      "gsearch": 316035,
+      "socialbook": 10685,
+      "(missing)": 83328
+    },
+    "utm_source_by_repeat_flag": {
+      "bsearch": {
+        "is_repeat_0": 57802,
+        "is_repeat_1": 5021
+      },
+      "gsearch": {
+        "is_repeat_0": 294832,
+        "is_repeat_1": 21203
+      },
+      "socialbook": {
+        "is_repeat_0": 10685,
+        "is_repeat_1": 0
+      },
+      "(missing)": {
+        "is_repeat_0": 30999,
+        "is_repeat_1": 52329
+      }
+    },
+    "device_by_utm_missing": {
+      "desktop": {
+        "utm_present": 275451,
+        "utm_missing": 51576
+      },
+      "mobile": {
+        "utm_present": 114092,
+        "utm_missing": 31752
+      }
+    }
+  },
+  "funnel": {
+    "unique_paths": 120,
+    "invalid_canonical_step_rows": 0,
+    "steps": [
+      {
+        "step": 1,
+        "sessions": 472871,
+        "urls": {
+          "/home": 137576,
+          "/lander-1": 47574,
+          "/lander-2": 131170,
+          "/lander-3": 79000,
+          "/lander-4": 9385,
+          "/lander-5": 68166
+        },
+        "next_step_sessions": 261231,
+        "dropped_sessions": 211640,
+        "drop_off_rate_from_step": 0.447564
+      },
+      {
+        "step": 2,
+        "sessions": 261231,
+        "urls": {
+          "/products": 261231
+        },
+        "next_step_sessions": 210214,
+        "dropped_sessions": 51017,
+        "drop_off_rate_from_step": 0.195295
+      },
+      {
+        "step": 3,
+        "sessions": 210214,
+        "urls": {
+          "/the-birthday-sugar-panda": 19046,
+          "/the-forever-love-bear": 26033,
+          "/the-hudson-river-mini-bear": 2610,
+          "/the-original-mr-fuzzy": 162525
+        },
+        "next_step_sessions": 94953,
+        "dropped_sessions": 115261,
+        "drop_off_rate_from_step": 0.548303
+      },
+      {
+        "step": 4,
+        "sessions": 94953,
+        "urls": {
+          "/cart": 94953
+        },
+        "next_step_sessions": 64484,
+        "dropped_sessions": 30469,
+        "drop_off_rate_from_step": 0.320885
+      },
+      {
+        "step": 5,
+        "sessions": 64484,
+        "urls": {
+          "/shipping": 64484
+        },
+        "next_step_sessions": 52058,
+        "dropped_sessions": 12426,
+        "drop_off_rate_from_step": 0.192699
+      },
+      {
+        "step": 6,
+        "sessions": 52058,
+        "urls": {
+          "/billing": 3617,
+          "/billing-2": 48441
+        },
+        "next_step_sessions": 32313,
+        "dropped_sessions": 19745,
+        "drop_off_rate_from_step": 0.379288
+      },
+      {
+        "step": 7,
+        "sessions": 32313,
+        "urls": {
+          "/thank-you-for-your-order": 32313
+        },
+        "next_step_sessions": null,
+        "dropped_sessions": null,
+        "drop_off_rate_from_step": null
+      }
+    ],
+    "pageviews_per_session": {
+      "1": 211640,
+      "2": 51017,
+      "3": 115261,
+      "4": 30469,
+      "5": 12426,
+      "6": 19745,
+      "7": 32313
+    },
+    "pageview_gap_seconds": {
+      "count": 715253,
+      "min": 15.0,
+      "p25": 86.0,
+      "median": 151.0,
+      "p75": 220.0,
+      "max": 501.0,
+      "mean": 156.904332,
+      "negative_count": 0,
+      "zero_count": 0,
+      "measurable_intervals": 715253,
+      "unmeasurable_final_pageviews": 472871
+    },
+    "session_duration_seconds_last_minus_first": {
+      "count": 472871,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 136.0,
+      "p75": 400.0,
+      "max": 1584.0,
+      "mean": 237.329618
+    },
+    "top_paths": {
+      "/lander-2": 59249,
+      "/home": 57346,
+      "/lander-3": 39733,
+      "/home > /products > /the-original-mr-fuzzy": 28221,
+      "/lander-2 > /products > /the-original-mr-fuzzy": 26815,
+      "/lander-1": 25330,
+      "/lander-5": 25131,
+      "/home > /products": 16110,
+      "/lander-5 > /products > /the-original-mr-fuzzy": 14989,
+      "/lander-3 > /products": 11996
+    }
+  },
+  "product_timeline": {
+    "1": {
+      "product_name": "The Original Mr. Fuzzy",
+      "product_created_at": "2012-03-19 08:00:00",
+      "first_product_pageview_at": "2012-03-19 09:10:52",
+      "first_order_item_at": "2012-03-19 10:42:46",
+      "first_primary_order_item_at": "2012-03-19 10:42:46",
+      "first_secondary_order_item_at": "2013-09-27 01:40:13",
+      "order_items": 24226,
+      "primary_order_items": 23861,
+      "secondary_order_items": 365,
+      "pageviews": 162525
+    },
+    "2": {
+      "product_name": "The Forever Love Bear",
+      "product_created_at": "2013-01-06 13:00:00",
+      "first_product_pageview_at": "2013-01-06 13:27:48",
+      "first_order_item_at": "2013-01-07 11:40:06",
+      "first_primary_order_item_at": "2013-01-07 11:40:06",
+      "first_secondary_order_item_at": "2013-09-25 08:49:13",
+      "order_items": 5796,
+      "primary_order_items": 4803,
+      "secondary_order_items": 993,
+      "pageviews": 26033
+    },
+    "3": {
+      "product_name": "The Birthday Sugar Panda",
+      "product_created_at": "2013-12-12 09:00:00",
+      "first_product_pageview_at": "2013-12-12 13:06:48",
+      "first_order_item_at": "2013-12-12 11:49:54",
+      "first_primary_order_item_at": "2013-12-12 13:42:30",
+      "first_secondary_order_item_at": "2013-12-12 11:49:54",
+      "order_items": 4985,
+      "primary_order_items": 3068,
+      "secondary_order_items": 1917,
+      "pageviews": 19046
+    },
+    "4": {
+      "product_name": "The Hudson River Mini bear",
+      "product_created_at": "2014-02-05 10:00:00",
+      "first_product_pageview_at": "2014-12-05 14:28:49",
+      "first_order_item_at": "2014-02-05 11:02:39",
+      "first_primary_order_item_at": "2014-12-06 15:24:52",
+      "first_secondary_order_item_at": "2014-02-05 11:02:39",
+      "order_items": 5018,
+      "primary_order_items": 581,
+      "secondary_order_items": 4437,
+      "pageviews": 2610
+    }
+  },
+  "product_launch_checks": {
+    "product_pageviews_before_product_created": 0,
+    "order_items_before_product_created": 0,
+    "primary_order_items_before_first_product_pageview": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    }
+  },
+  "time_coverage": {
+    "sessions_min": "2012-03-19 08:04:16",
+    "sessions_max": "2015-03-19 07:59:08",
+    "pageviews_min": "2012-03-19 08:04:16",
+    "pageviews_max": "2015-03-19 07:59:32",
+    "orders_min": "2012-03-19 10:42:46",
+    "orders_max": "2015-03-19 05:38:31",
+    "order_items_min": "2012-03-19 10:42:46",
+    "order_items_max": "2015-03-19 05:38:31",
+    "refunds_min": "2012-04-06 11:32:43",
+    "refunds_max": "2015-04-01 18:11:08",
+    "products_min": "2012-03-19 08:00:00",
+    "products_max": "2014-02-05 10:00:00",
+    "calendar_days_in_session_range": 1096,
+    "sessions_dates_present": 1096,
+    "orders_dates_present": 1092,
+    "orders_missing_calendar_dates": [
+      {
+        "date": "2012-04-28",
+        "sessions_on_date": 40
+      },
+      {
+        "date": "2012-05-05",
+        "sessions_on_date": 49
+      },
+      {
+        "date": "2012-05-06",
+        "sessions_on_date": 58
+      },
+      {
+        "date": "2012-05-07",
+        "sessions_on_date": 136
+      }
+    ],
+    "sessions_on_last_data_date": 151,
+    "orders_on_last_data_date": 12,
+    "refund_full_observation_cutoff": "2015-03-16 18:11:08",
+    "orders_after_full_refund_window_cutoff": 183,
+    "refund_window_note": "Maximum observed refund lag is used as the empirical refund observation window; orders after the cutoff have incomplete refund follow-up in this snapshot.",
+    "month_range": {
+      "first_month": "2012-03",
+      "last_month": "2015-03",
+      "months": 37
+    }
+  },
+  "baseline_reconciliation": {
+    "total_records_all_tables": 1735068,
+    "total_columns_all_tables": 36,
+    "total_cells_all_tables": 9555681,
+    "total_null_cells_all_tables": 289901,
+    "total_sessions": 472871,
+    "total_pageviews": 1188124,
+    "total_orders": 32313,
+    "total_order_items": 40025,
+    "total_products": 4,
+    "total_refunds": 1731,
+    "total_units_purchased_on_orders": 40025,
+    "gross_revenue_usd": 1938509.75,
+    "total_cogs_usd": 722370.25,
+    "gross_profit_before_refunds_usd": 1216139.5,
+    "gross_margin_before_refunds": 0.627358,
+    "total_refund_amount_usd": 85338.69,
+    "net_revenue_after_refunds_usd": 1853171.06,
+    "conversion_rate_orders_over_sessions": 0.068334,
+    "average_order_value_usd": 59.99,
+    "refund_rate_item_count": 0.043248,
+    "refund_rate_order_count_any_refund": 0.053322,
+    "refund_rate_gross_revenue": 0.044023,
+    "ordering_users": 31696,
+    "buyer_share_of_users": 0.080382,
+    "repeat_buyers_2plus_orders": 591,
+    "orders_from_repeat_buyers": 1208,
+    "gross_revenue_from_repeat_buyers_usd": 74356.44,
+    "orders_on_repeat_sessions": 6149,
+    "orders_on_new_sessions": 26164
+  },
+  "urls": {
+    "/billing": 3617,
+    "/billing-2": 48441,
+    "/cart": 94953,
+    "/home": 137576,
+    "/lander-1": 47574,
+    "/lander-2": 131170,
+    "/lander-3": 79000,
+    "/lander-4": 9385,
+    "/lander-5": 68166,
+    "/products": 261231,
+    "/shipping": 64484,
+    "/thank-you-for-your-order": 32313,
+    "/the-birthday-sugar-panda": 19046,
+    "/the-forever-love-bear": 26033,
+    "/the-hudson-river-mini-bear": 2610,
+    "/the-original-mr-fuzzy": 162525
+  },
+  "utm_combinations": {
+    "gsearch | nonbrand | g_ad_1 | desktop | https://www.gsearch.com": 195155,
+    "gsearch | nonbrand | g_ad_1 | mobile | https://www.gsearch.com": 87551,
+    "bsearch | nonbrand | b_ad_1 | desktop | https://www.bsearch.com": 47395,
+    "(missing) | (missing) | (missing) | desktop | (missing)": 23284,
+    "(missing) | (missing) | (missing) | desktop | https://www.gsearch.com": 21150,
+    "gsearch | brand | g_ad_2 | desktop | https://www.gsearch.com": 19922,
+    "(missing) | (missing) | (missing) | mobile | (missing)": 16633,
+    "(missing) | (missing) | (missing) | mobile | https://www.gsearch.com": 14052,
+    "gsearch | brand | g_ad_2 | mobile | https://www.gsearch.com": 13407,
+    "bsearch | nonbrand | b_ad_1 | mobile | https://www.bsearch.com": 7514,
+    "(missing) | (missing) | (missing) | desktop | https://www.bsearch.com": 7142,
+    "bsearch | brand | b_ad_2 | desktop | https://www.bsearch.com": 6867,
+    "socialbook | desktop_targeted | social_ad_2 | desktop | https://www.socialbook.com": 5590,
+    "socialbook | pilot | social_ad_1 | mobile | https://www.socialbook.com": 4573,
+    "(missing) | (missing) | (missing) | mobile | https://www.bsearch.com": 1067,
+    "bsearch | brand | b_ad_2 | mobile | https://www.bsearch.com": 1047,
+    "socialbook | pilot | social_ad_1 | desktop | https://www.socialbook.com": 522
+  }
+}
