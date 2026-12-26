@@ -1,0 +1,998 @@
+{
+  "summary": {
+    "total_checks": 119,
+    "passed": 119,
+    "failed": 0,
+    "all_passed": true
+  },
+  "metadata": {
+    "refund_window_days": 16,
+    "refund_snapshot_max": "2015-04-01 18:11:08",
+    "refund_full_window_cutoff": "2015-03-16 18:11:08",
+    "orders_with_full_refund_window": 32130,
+    "orders_without_full_refund_window": 183,
+    "traffic_tracking_status_counts": {
+      "attributed": 389543,
+      "unattributed_no_referrer": 39917,
+      "unattributed_with_referrer": 43411
+    },
+    "utm_source_label_counts": {
+      "(unattributed)": 83328,
+      "bsearch": 62823,
+      "gsearch": 316035,
+      "socialbook": 10685
+    },
+    "pageviews_with_funnel_step": 1188124,
+    "pageviews_measurable_intervals": 715253,
+    "pageviews_final_unmeasured": 472871,
+    "orders_on_last_day": 12
+  },
+  "baseline": {
+    "sessions": 472871,
+    "pageviews": 1188124,
+    "orders": 32313,
+    "order_items": 40025,
+    "products": 4,
+    "refunds": 1731,
+    "gross_revenue_usd": 1938509.75,
+    "total_cogs_usd": 722370.25,
+    "total_refund_amount_usd": 85338.69,
+    "net_revenue_usd": 1853171.06,
+    "distinct_users": 394318,
+    "repeat_buyers": 591
+  },
+  "checks": [
+    {
+      "check_name": "website_sessions: processed rows equal raw rows",
+      "category": "row_count",
+      "expected": 472871,
+      "actual": 472871,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: raw rows equal Phase 01 expected",
+      "category": "row_count",
+      "expected": 472871,
+      "actual": 472871,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: primary key duplicates",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: primary key nulls",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: exact duplicate rows",
+      "category": "duplicate",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: processed rows equal raw rows",
+      "category": "row_count",
+      "expected": 1188124,
+      "actual": 1188124,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: raw rows equal Phase 01 expected",
+      "category": "row_count",
+      "expected": 1188124,
+      "actual": 1188124,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: primary key duplicates",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: primary key nulls",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: exact duplicate rows",
+      "category": "duplicate",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: processed rows equal raw rows",
+      "category": "row_count",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: raw rows equal Phase 01 expected",
+      "category": "row_count",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: primary key duplicates",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: primary key nulls",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: exact duplicate rows",
+      "category": "duplicate",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items: processed rows equal raw rows",
+      "category": "row_count",
+      "expected": 40025,
+      "actual": 40025,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items: raw rows equal Phase 01 expected",
+      "category": "row_count",
+      "expected": 40025,
+      "actual": 40025,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items: primary key duplicates",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items: primary key nulls",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items: exact duplicate rows",
+      "category": "duplicate",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "products: processed rows equal raw rows",
+      "category": "row_count",
+      "expected": 4,
+      "actual": 4,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "products: raw rows equal Phase 01 expected",
+      "category": "row_count",
+      "expected": 4,
+      "actual": 4,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "products: primary key duplicates",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "products: primary key nulls",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "products: exact duplicate rows",
+      "category": "duplicate",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds: processed rows equal raw rows",
+      "category": "row_count",
+      "expected": 1731,
+      "actual": 1731,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds: raw rows equal Phase 01 expected",
+      "category": "row_count",
+      "expected": 1731,
+      "actual": 1731,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds: primary key duplicates",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds: primary key nulls",
+      "category": "primary_key",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds: exact duplicate rows",
+      "category": "duplicate",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: created_at parsed without NaT",
+      "category": "timestamp",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: created_at is datetime",
+      "category": "dtype",
+      "expected": "datetime64",
+      "actual": "datetime64[ns]",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: created_at parsed without NaT",
+      "category": "timestamp",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: created_at is datetime",
+      "category": "dtype",
+      "expected": "datetime64",
+      "actual": "datetime64[ns]",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: created_at parsed without NaT",
+      "category": "timestamp",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: created_at is datetime",
+      "category": "dtype",
+      "expected": "datetime64",
+      "actual": "datetime64[ns]",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items: created_at parsed without NaT",
+      "category": "timestamp",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items: created_at is datetime",
+      "category": "dtype",
+      "expected": "datetime64",
+      "actual": "datetime64[ns]",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "products: created_at parsed without NaT",
+      "category": "timestamp",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "products: created_at is datetime",
+      "category": "dtype",
+      "expected": "datetime64",
+      "actual": "datetime64[ns]",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds: created_at parsed without NaT",
+      "category": "timestamp",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds: created_at is datetime",
+      "category": "dtype",
+      "expected": "datetime64",
+      "actual": "datetime64[ns]",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: created_at min",
+      "category": "timestamp",
+      "expected": "2012-03-19 08:04:16",
+      "actual": "2012-03-19 08:04:16",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds: created_at max",
+      "category": "timestamp",
+      "expected": "2015-04-01 18:11:08",
+      "actual": "2015-04-01 18:11:08",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: derived utm_source_label has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: derived utm_campaign_label has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: derived utm_content_label has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: derived traffic_tracking_status has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: derived referer_missing has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: raw null count preserved in utm_source",
+      "category": "missing",
+      "expected": 83328,
+      "actual": 83328,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: raw null count preserved in utm_campaign",
+      "category": "missing",
+      "expected": 83328,
+      "actual": 83328,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: raw null count preserved in utm_content",
+      "category": "missing",
+      "expected": 83328,
+      "actual": 83328,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: raw null count preserved in http_referer",
+      "category": "missing",
+      "expected": 39917,
+      "actual": 39917,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: attributed sessions",
+      "category": "derived",
+      "expected": 389543,
+      "actual": 389543,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: unattributed_no_referrer sessions",
+      "category": "derived",
+      "expected": 39917,
+      "actual": 39917,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: unattributed_with_referrer sessions",
+      "category": "derived",
+      "expected": 43411,
+      "actual": 43411,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: partial UTM sessions",
+      "category": "derived",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: referer_missing count",
+      "category": "derived",
+      "expected": 39917,
+      "actual": 39917,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_sessions: distinct users",
+      "category": "derived",
+      "expected": 394318,
+      "actual": 394318,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: derived pageview_seq has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: derived funnel_step has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: derived funnel_step_name has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: derived is_final_pageview has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: unmapped funnel URLs",
+      "category": "derived",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: pageview_seq equals canonical funnel_step",
+      "category": "derived",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: duplicate URL within a session",
+      "category": "derived",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: final pageviews equal session count",
+      "category": "derived",
+      "expected": 472871,
+      "actual": 472871,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: measurable intervals",
+      "category": "derived",
+      "expected": 715253,
+      "actual": 715253,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: negative pageview gaps",
+      "category": "derived",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: minimum gap seconds",
+      "category": "derived",
+      "expected": 15,
+      "actual": 15,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "website_pageviews: maximum gap seconds",
+      "category": "derived",
+      "expected": 501,
+      "actual": 501,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: derived order_date has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: derived has_full_refund_window has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "products: derived pageview_url has no nulls",
+      "category": "missing",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "FK orphans: pageviews.website_session_id -> sessions",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "FK orphans: orders.website_session_id -> sessions",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "FK orphans: orders.user_id -> sessions.user_id",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "FK orphans: orders.primary_product_id -> products",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "FK orphans: order_items.order_id -> orders",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "FK orphans: order_items.product_id -> products",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "FK orphans: refunds.order_item_id -> order_items",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "FK orphans: refunds.order_id -> orders",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.user_id equals session user_id mismatches",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "refunds.order_id equals item order_id mismatches",
+      "category": "referential_integrity",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "sessions.created_at equals first pageview",
+      "category": "business_logic",
+      "expected": 472871,
+      "actual": 472871,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.created_at equals last pageview",
+      "category": "business_logic",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders last pageview is thank-you",
+      "category": "business_logic",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.website_session_id is unique",
+      "category": "business_logic",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.items_purchased equals item row count",
+      "category": "business_logic",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.price_usd equals sum item price",
+      "category": "business_logic",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.cogs_usd equals sum item cogs",
+      "category": "business_logic",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders with exactly one primary item",
+      "category": "business_logic",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.primary_product_id matches primary item",
+      "category": "business_logic",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders with duplicate product lines",
+      "category": "business_logic",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items.created_at equals order created_at",
+      "category": "business_logic",
+      "expected": 40025,
+      "actual": 40025,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "refund amount equals item price",
+      "category": "business_logic",
+      "expected": 1731,
+      "actual": 1731,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "refunds dated before their order",
+      "category": "business_logic",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "refund lag minimum days",
+      "category": "business_logic",
+      "expected": 2.0,
+      "actual": 2.0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "refund lag maximum days",
+      "category": "business_logic",
+      "expected": 16.0,
+      "actual": 16.0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: has_full_refund_window True",
+      "category": "derived",
+      "expected": 32130,
+      "actual": 32130,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders: has_full_refund_window False",
+      "category": "derived",
+      "expected": 183,
+      "actual": 183,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders after full refund cutoff count",
+      "category": "derived",
+      "expected": 183,
+      "actual": 183,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "is_repeat_session matches user session sequence",
+      "category": "business_logic",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "repeat buyers with >=2 orders",
+      "category": "derived",
+      "expected": 591,
+      "actual": 591,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.price_usd: non-positive values",
+      "category": "numeric",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "orders.cogs_usd: non-positive values",
+      "category": "numeric",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items.price_usd: non-positive values",
+      "category": "numeric",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_items.cogs_usd: non-positive values",
+      "category": "numeric",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "order_item_refunds.refund_amount_usd: non-positive values",
+      "category": "numeric",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: total sessions",
+      "category": "baseline",
+      "expected": 472871,
+      "actual": 472871,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: total orders",
+      "category": "baseline",
+      "expected": 32313,
+      "actual": 32313,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: total order items",
+      "category": "baseline",
+      "expected": 40025,
+      "actual": 40025,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: total refunds",
+      "category": "baseline",
+      "expected": 1731,
+      "actual": 1731,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: gross revenue USD",
+      "category": "baseline",
+      "expected": 1938509.75,
+      "actual": 1938509.75,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: total COGS USD",
+      "category": "baseline",
+      "expected": 722370.25,
+      "actual": 722370.25,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: total refund amount USD",
+      "category": "baseline",
+      "expected": 85338.69,
+      "actual": 85338.69,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: net revenue USD",
+      "category": "baseline",
+      "expected": 1853171.06,
+      "actual": 1853171.06,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: item-level gross revenue USD",
+      "category": "baseline",
+      "expected": 1938509.75,
+      "actual": 1938509.75,
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check_name": "baseline: item-level COGS USD",
+      "category": "baseline",
+      "expected": 722370.25,
+      "actual": 722370.25,
+      "passed": true,
+      "details": ""
+    }
+  ]
+}
